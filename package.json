@@ -1,0 +1,24 @@
+{
+  "name": "dsh-douyin-analyzer",
+  "version": "0.1.0",
+  "description": "DeepSeek Harness plugin for local Douyin video and script audits",
+  "license": "MIT",
+  "type": "module",
+  "main": "index.js",
+  "engines": {
+    "node": ">=22"
+  },
+  "files": ["index.js", "lib", "skills", "templates", "cordis.patch.yml"],
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": ["dsh-plugin", "deepseek-harness", "douyin", "ffmpeg"],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "peerDependencies": {
+    "@deepseek-ai/dsh-tools": "*"
+  }
+}
